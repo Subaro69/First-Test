@@ -1,0 +1,61 @@
+
+RED = "\033[31m"
+GREEN = "\033[32m"
+YELLOW = "\033[33m"
+BLUE = "\033[34m"
+CYAN = "\033[36m"
+RESET = "\033[0m" 
+
+import time
+print (""""
+ _  _  _       _                                      
+(_)(_)(_)     | |                            _        
+ _  _  _ _____| | ____ ___  ____  _____    _| |_ ___  
+| || || | ___ | |/ ___) _ \|    \| ___ |  (_   _) _ \ 
+| || || | ____| ( (__| |_| | | | | ____|    | || |_| |
+ \_____/|_____)\_)____)___/|_|_|_|_____)     \__)___/ 
+                                                      
+                _______ _                             
+               (_______|_)            _               
+ ____  _   _    _____   _  ____ ___ _| |_             
+|    \| | | |  |  ___) | |/ ___)___|_   _)            
+| | | | |_| |  | |     | | |  |___ | | |_             
+|_|_|_|\__  |  |_|     |_|_|  (___/   \__)            
+      (____/                                          
+ ______           _                                   
+(_____ \         (_)              _                   
+ _____) )___ ___  _ _____  ____ _| |_                 
+|  ____/ ___) _ \| | ___ |/ ___|_   _)                
+| |   | |  | |_| | | ____( (___  | |_                 
+|_|   |_|   \___/| |_____)\____)  \__)                
+               (__/                                   
+""") 
+
+time.sleep(1.5)
+print(GREEN +"wokeup and your system turned From windows to Linux!!!")
+
+choice1 = input ("Start learning Linux(y/n")
+print("/n[INFO]Loading Kernel..")
+time.sleep(2)
+
+if choice1 == "y":
+    
+     print("/n YOU ARE IN LINUX SYSTEM NOW! \
+     Sudo Mode Activated...")
+elif choice1 == "n":
+ print("Bad Decision..")
+time.sleep(1)
+
+choice2 = input("Back to windows?(y/n)")
+if choice2 == "y":
+     print("checking Premissions..")
+     time.sleep(2)
+
+     print("/n Theres no going back....")
+     time.sleep(1)
+     exit()
+elif choice2 == "n":
+ print("Good Choise,Stay Powerful..")
+
+else:
+ print("WRONG INPUT!!")
